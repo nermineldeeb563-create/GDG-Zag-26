@@ -1,0 +1,208 @@
+body {
+    max-width: 1440px;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    margin: 0;
+    padding: 0;
+
+    height: 70vh;
+    background-image: url(images/back.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: white;
+}
+
+header h2 {
+    margin-top: 5px;
+}
+
+.contain {
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    padding: 0 200px 0 20px;
+}
+
+.contain ul {
+    display: flex;
+    gap: 30px;
+    list-style: none
+}
+
+.speeh h1 {
+    text-align: center;
+    font-size: 35px;
+    font-weight: 700
+}
+
+.speeh pre {
+    text-align: center;
+    font-size: 12px;
+    line-padding: 0;
+    line-height: 10px;
+}
+
+.speeh {
+    display: grid;
+    place-content: center;
+
+}
+
+.speeh img {
+    width: 100px;
+    height: 20px;
+    padding-left: 170px;
+}
+
+nav {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    padding: 10px;
+    margin-top: 30px;
+
+
+}
+
+.vector {
+    margin-top: 0;
+    padding-top: 0;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.vector p {
+    color: rgb(196, 85, 6)
+}
+
+section {
+    background-color: #f7f7f7;
+}
+
+.product {
+    display: grid;
+    place-content: center;
+    background-color: #f7f7f7;
+    margin-top: 40px;
+}
+
+.product h2 {
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.product ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    background-color: #eeecec;
+    padding: 30px;
+    border-radius: 45%;
+
+}
+
+.product ul a {
+    color: rgb(32, 30, 30);
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.product ul a:hover {
+    background-color: white;
+    padding: 15px;
+    border-radius: 40%;
+}
+
+
+
+.phote {
+    margin: 50px;
+
+    display: flex;
+    justify-content: space-evenly;
+
+
+}
+
+photo1 {
+    border: solid;
+    border-color: white;
+}
+
+.phote div p,
+h4,
+h5 {
+    margin: 0;
+    padding: 0
+}
+
+.phote div h5 {
+    font-size: 12px;
+    font-weight: 300;
+    color: rgb(60, 59, 59)
+}
+
+.adding {
+    display: flex;
+    gap: 140px;
+    align-items: center;
+}
+
+.add {
+    background-color: rgb(16, 4, 48);
+    color: white;
+    padding: 15px;
+    border-radius: 48%;
+    font-size: 20px;
+    margin-bottom: 5px;
+
+}
+
+
+.rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+}
+
+.dot {
+    font-size: 30px;
+    cursor: pointer;
+    color: #ccc;
+}
+
+.dot:hover,
+.dot:hover~.dot {
+    color: #ffca08;
+}
+
+section .vector {
+    display: flex;
+    justify-content: center;
+}
+
+.section4 {
+    display: flex;
+
+    align-items: center;
+    margin-top: 45px;
+    gap: 15px;
+}
+
+.imge img {
+    width: 60%;
+
+}
+
+.exper {
+    color: rgb(196, 85, 6);
+}
+
+.imge {
+    box-shadow: 4px 3px 2px #eeecec;
+}
